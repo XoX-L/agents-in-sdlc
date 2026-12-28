@@ -1,19 +1,19 @@
 ---
-title: "レッスン 6 - Issue とセッションの活用"
-description: "範囲を絞ったバックログを作成し、Issue を選んで分離された worktree で実装し、自分で差分をレビューします。"
+title: "レッスン 6 - issue とセッションを扱う"
+description: "テーマを絞ったバックログを作成し、issue を選んで隔離された worktree で実装し、差分を自分で確認します。"
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-05
 ---
 
-エージェントに、範囲を絞った製品の改善案を提案してもらいます。そのアイデアを GitHub Issue にし、分離されたセッションで 1 つの Issue を実装します。
+エージェントにテーマを絞った改善案を提案させ、その案を GitHub issue にして、隔離されたセッションで 1 つ実装します。
 
-このレッスンでは、次の内容を学習します。
+このレッスンでは、次のことを行います。
 
-- Space Quiz 用に、範囲を絞った Issue を 3 つ作成する。
-- **Issues** でバックログを確認する。
-- Issue から新しい worktree のセッションを開始する。
-- **Changes** タブで差分をレビューし、機能を確認する。
+- Space Quiz 向けのテーマを絞った issue を 3 つ作成します。
+- **Issues** でバックログを確認します。
+- 新しい worktree で issue からセッションを開始します。
+- **Changes** タブで差分を確認し、機能を検証します。
 
 ## Issues でバックログを作成する
 
@@ -23,40 +23,40 @@ lastUpdated: 2026-10-05
 Review the space quiz and suggest three focused feature ideas that could each be completed in a short session. Create a separate GitHub issue for each idea with a clear title, user-focused description, and acceptance criteria. Do not implement them yet.
 ```
 
-**Issues** を開いて 3 つの Issue をレビューし、価値が明確で、無理なく取り組める範囲のものを 1 つ選びます。
+**Issues** を開き、3 つの issue を確認して、価値が明確で作業範囲が適切なものを選びます。
 
-![Copilot app の Issues ビューの図。サイドバーには New、Pull requests、Issues、Automations、Customize、More、space-quiz プロジェクトが並んでいます。メイン領域には Assigned to me、Created by me、Mentioning me、Done のタブ、検索ボックス、State と Assignee のフィルター、space-quiz リポジトリの未解決 Issue 3 件の一覧があります。](../../../_images/first-steps-app-issues.svg)
+![Copilot app の Issues ビュー。サイドバーに New、Pull requests、Issues、Automations、Customize、More、space-quiz プロジェクトが表示されています。メイン領域には Assigned to me、Created by me、Mentioning me、Done のタブ、検索ボックス、State と Assignee のフィルター、space-quiz リポジトリの未完了 issue が 3 件表示されています。](../../../_images/first-steps-app-issues.svg)
 
-**Issues** は、すべてのリポジトリの GitHub Issue をアプリに集め、**Assigned to me**、**Created by me**、**Mentioning me**、**Done** で絞り込みます。
+**Issues** では、**Assigned to me**、**Created by me**、**Mentioning me**、**Done** で絞り込み、すべてのリポジトリの GitHub issue をアプリ内で確認できます。
 
-## Issue を実装する
+## issue を実装する
 
-1. **Issues** から、選んだ Issue を開きます。
+1. **Issues** から選んだ issue を開きます。
 2. **New session** を選択します。
-3. 確認を求められたら **new worktree** を選びます。
-4. **Interactive** モードと、使用したいモデルを使います。
+3. プロンプトが表示されたら **new worktree** を選びます。
+4. **Interactive** モードと使用するモデルを選びます。
 5. 次のプロンプトを送信します。
 
    ```plaintext
    Implement this issue completely. Keep the single-file, dependency-free design, test the behavior in the integrated browser, and summarize the changes when finished.
    ```
 
-新しい worktree は、レビューしてマージする準備が整うまで、この機能をデフォルトブランチから分離します。
+新しい worktree によって、レビューしてマージする準備ができるまで、この機能を既定のブランチから隔離できます。
 
-## 自分で差分をレビューする
+## 差分を自分で確認する
 
-エージェントから報告があっても、その内容をそのまま信じるのではなく確認します。
+エージェントの報告を鵜呑みにしないでください。
 
 1. 右側のフライアウトを開き、**Changes** タブを選択します。
 2. セッションが変更したすべてのファイルの差分を読みます。
-3. 統合ブラウザーで機能をテストし、Issue の受け入れ条件を満たしていることを確認します。
+3. 統合ブラウザーで機能をテストし、issue の受け入れ条件を満たしていることを確認します。
 
-![右側のフライアウトで Changes タブを開いた Copilot app セッションの図。index.html の 1 ファイルが変更され、142 行の追加と 8 行の削除が表示されています。セッションの会話の横に差分がインラインで表示されています。](../../../_images/first-steps-app-changes-tab.svg)
+![右側のフライアウトで Changes タブを開いた Copilot app セッション。変更されたファイルは index.html で、142 行追加、8 行削除され、セッションの会話の横にインライン差分が表示されています。](../../../_images/first-steps-app-changes-tab.svg)
 
-**Changes** タブは、セッションが変更したすべてのファイルを一覧にし、差分をインラインで表示します。
+**Changes** タブには、セッションが変更したすべてのファイルと、インラインの差分が表示されます。
 
 ## まとめと次のステップ
 
-バックログを作成し、分離されたセッションで 1 つの Issue を実装して、差分をレビューしました。[レッスン 7: 編集前の計画][next-lesson]に進みます。
+バックログを作成し、隔離されたセッションで issue を実装して差分を確認しました。[レッスン 7: 編集前に計画する][next-lesson]に進みます。
 
 [next-lesson]: ../7-plan-mode/

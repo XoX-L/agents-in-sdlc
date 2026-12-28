@@ -1,23 +1,23 @@
 ---
-title: "レッスン 5 - プロジェクトの公開"
-description: "ローカルで試作した Space Quiz を GitHub のパブリックリポジトリにします。"
+title: "レッスン 5 - プロジェクトを公開する"
+description: "ローカルの Space Quiz を公開 GitHub リポジトリにします。"
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-05
 ---
 
-Space Quiz を公開して、Issue を管理し、分離された worktree を使い、プルリクエストのワークフローを完了できるようにします。
+Space Quiz を公開し、issue の管理、隔離された worktree の利用、pull request ワークフローに取り組めるようにします。
 
-このレッスンでは、次の内容を学習します。
+このレッスンでは、次のことを行います。
 
-- フォルダーを Git リポジトリとして初期化する。
-- GitHub のパブリックリポジトリを作成してプッシュする。
-- Copilot app でプロジェクトを GitHub にリンクする。
+- フォルダーを Git リポジトリとして初期化します。
+- 公開 GitHub リポジトリを作成して push します。
+- Copilot app でプロジェクトを GitHub にリンクします。
 
 ## リポジトリを公開する
 
 > [!WARNING]
-> 承認設定によって、リポジトリの作成やコードのプッシュの前にエージェントが確認を求める場合と、操作が自動で承認される場合があります。**Approve all** では、個別の確認プロンプトが表示されるとは限りません。公開用のプロンプトを送信する前に、設定、依頼する操作、その対象をレビューしてください。
+> 承認設定によっては、エージェントがリポジトリの作成やコードの push の前に確認を求めることも、自動的に承認されることもあります。**Approve all** を選択している場合、個別の確認は表示されません。公開プロンプトを送る前に、設定、要求された操作、送信先を確認してください。
 
 次のプロンプトを送信します。
 
@@ -25,7 +25,7 @@ Space Quiz を公開して、Issue を管理し、分離された worktree を�
 Initialize this folder as a Git repository, create an initial commit, and create a new public GitHub repository named space-quiz in my account. Push the current branch and set it as the default branch. Refresh the project within this app so the GitHub project is linked.
 ```
 
-エージェントの作業が完了したら、次を行います。
+エージェントが完了したら、次の手順を行います。
 
 1. GitHub で新しいリポジトリを開きます。
 2. `index.html` があることを確認します。
@@ -33,6 +33,6 @@ Initialize this folder as a Git repository, create an initial commit, and create
 
 ## まとめと次のステップ
 
-プロジェクトが GitHub リポジトリになりました。[レッスン 6: Issue とセッションの活用][next-lesson]に進みます。
+プロジェクトを GitHub リポジトリにできました。[レッスン 6: issue とセッションを扱う][next-lesson]に進みます。
 
 [next-lesson]: ../6-issues-and-sessions/

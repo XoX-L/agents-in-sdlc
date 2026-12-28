@@ -1,19 +1,19 @@
 ---
-title: "レッスン 4 - Issue の並行作業"
-description: "バックログを作成し、サイドパネルから Issue をチャットに追加して /diff で変更をレビューし、専用の worktree で 2 つ目のセッションを開始します。"
+title: "レッスン 4 - issue を並行して進める"
+description: "バックログを作成し、サイドパネルからチャットに issue を追加して、/diff で変更を確認し、worktree で 2 つ目のセッションを開始します。"
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
 ---
 
-バックログと実装の流れをターミナルで管理し、独立した作業には別々のセッションを開きます。
+バックログと実装のワークフローをターミナルで進め、独立した作業ごとに別のセッションを開きます。
 
-このレッスンでは、次の内容を学習します。
+このレッスンでは、次のことを行います。
 
-- 範囲を絞った GitHub Issue を 3 つ作成する。
-- サイドパネルから Issue をチャットに追加して実装する。
-- `/diff` で変更をレビューする。
-- 分離された worktree で 2 つ目のセッションを開始する。
+- テーマを絞った GitHub issue を 3 つ作成します。
+- サイドパネルからチャットに issue を追加して実装します。
+- `/diff` で変更を確認します。
+- 隔離された worktree で 2 つ目のセッションを開始します。
 
 ## バックログを作成する
 
@@ -23,38 +23,38 @@ lastUpdated: 2026-09-28
 Review the space quiz and create three focused GitHub issues with clear titles, user-focused descriptions, and acceptance criteria. Do not implement them yet.
 ```
 
-## このセッションで最初の Issue に取り組む
+## このセッションで最初の issue に取り組む
 
-1. <kbd>Left arrow</kbd> キーを押してサイドパネルを開き、<kbd>Tab</kbd> を押して **Issues** タブに移動します。
-2. 最初の Issue を選択状態にして <kbd>c</kbd> を押し、コンテキストとしてチャットに追加します。先に Issue 全文を読むには、代わりに <kbd>Enter</kbd> を押します。
-3. エージェントに Issue の実装を依頼します。
+1. <kbd>Left arrow</kbd> キーを押してサイドパネルを開き、<kbd>Tab</kbd> キーで **Issues** タブに移動します。
+2. 最初の issue を選択し、<kbd>c</kbd> キーを押してコンテキストとしてチャットに追加します。最初に issue 全文を読むには、代わりに <kbd>Enter</kbd> キーを押します。
+3. エージェントに issue の実装を依頼します。
 
-![ターミナルに表示された Copilot CLI のサイドパネルの図。Current、Sessions、Issues、Pull requests、Gists のタブのうち Issues が選択されています。space-quiz リポジトリの未解決 Issue の検索フィルターに、Add a score screen at the end of the quiz という Issue が 1 件表示されています。Left arrow でパネルを開き、Tab でタブを移動するというヒントがあり、下部には検索用のスラッシュ、詳細表示の Enter、開くための o、worktree の w、チャットの c、すべてを表示する a が並んでいます。](../../../_images/first-steps-cli-side-panel.svg)
+![ターミナル内の Copilot CLI サイドパネル。Current、Sessions、Issues、Pull requests、Gists のタブのうち Issues が選択されています。space-quiz リポジトリの未完了 issue を絞り込む検索フィルターには「Add a score screen at the end of the quiz」という issue が 1 件表示されています。ヒントには Left arrow キーでパネルを開き、Tab でタブを移動することが示されています。下部には検索の slash、詳細の Enter、開く o、worktree の w、チャットの c、すべての項目の a が表示されています。](../../../_images/first-steps-cli-side-panel.svg)
 
-サイドパネルの上部にはすべてのタブが並び、下部のヒントには現在選択されている項目に対して操作するキーが表示されます。
+サイドパネルの上部には各タブが並び、下部には選択中の項目に使えるキーが表示されます。
 
-## `/diff` で変更をレビューする
+## `/diff` で変更を確認する
 
-プロジェクトを公開したので、動作を確認済みのバージョンと比較できます。`/diff` は、そのバージョンに対してこの Issue で何が変わったかを正確に表示します。これが、そのまま他の人にレビューを依頼する内容になります。
+プロジェクトは公開済みなので、比較できる確実なバージョンがあります。`/diff` を使うと、公開済みバージョンからこの issue によって変更された内容だけを確認できます。レビューを依頼する前に行う作業です。
 
-1. `/diff` を実行し、変更されたすべてのファイルを読みます。
-2. 問題がある箇所の修正を依頼し、再び `/diff` を実行します。
-3. Git を直接確認したいときは、いつでも `!git status` または `!git diff` を実行します。
+1. `/diff` を実行し、変更されたファイルをすべて読みます。
+2. 問題があれば修正を依頼して、もう一度 `/diff` を実行します。
+3. Git の状態を直接確認するときは、`!git status` または `!git diff` を実行します。
 
-## 2 つ目の Issue に並行して取り組む
+## 2 つ目の issue を並行して進める
 
 1. もう一度サイドパネルを開き、**Sessions** タブに切り替えます。
-2. 最初のセッションを残したまま、2 つ目の Issue 用の別のセッションを開始します。
-3. 新しいセッションで `/worktree` を実行し、現在の場所でブランチを切り替えるのではなく、分離された worktree を使用するようにします。これで、両方のセッションを互いに干渉せず同時に実行できます。
-4. <kbd>c</kbd> で 2 つ目の Issue をそのセッションに追加します。
-5. ひとまずその状態でセッションを置いておきます。次のレッスンでは、コードを書く前にこの Issue の計画を立てます。
+2. 最初のセッションを維持したまま、2 つ目の issue 用に別のセッションを開始します。
+3. 新しいセッションで `/worktree` を実行し、その場でブランチを切るのではなく隔離された worktree を作ります。2 つのセッションを互いに影響させず同時に実行できます。
+4. <kbd>c</kbd> キーを押して、2 つ目の issue をセッションに追加します。
+5. ここではセッションをそのままにします。次のレッスンでは、コードを書く前にこの issue の計画を立てます。
 
-![Copilot CLI で /worktree を実行した後の出力の図。issue-13-review-screen ブランチで worktree ../space-quiz-13 を作成し、main を変更せずにこのセッションがそこで作業するようになったことを示しています。](../../../_images/first-steps-cli-worktree.svg)
+![/worktree を実行した後の Copilot CLI の表示。ブランチ issue-13-review-screen に worktree ../space-quiz-13 を作成し、このセッションはそこで作業するため main ブランチには影響しないと報告しています。](../../../_images/first-steps-cli-worktree.svg)
 
-`/worktree` は、専用のブランチとチェックアウトにセッションを移すため、最初のセッションは影響を受けずに作業を続けられます。
+`/worktree` を実行すると、セッションは独自のブランチを持つ別のチェックアウトに移動するため、最初のセッションの作業を妨げません。
 
 ## まとめと次のステップ
 
-最初の Issue を実装して `/diff` でレビューし、専用の worktree で 2 つ目のセッションを開始しました。[レッスン 5: 編集前の計画][next-lesson]に進みます。
+最初の issue を実装して `/diff` で確認し、独自の worktree で 2 つ目のセッションを開始しました。[レッスン 5: 編集前に計画する][next-lesson]に進みます。
 
 [next-lesson]: ../5-plan-mode/

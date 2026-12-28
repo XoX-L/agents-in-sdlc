@@ -1,52 +1,52 @@
 ---
 title: "レッスン 0 - 前提条件とセットアップ"
-description: "ワークショップの前提条件を確認し、VS Code の Copilot Chat の動作を確認して GitHub Pull Requests and Issues 拡張機能を追加し、モデルを選びます。"
+description: "ワークショップの前提条件を確認し、VS Code で Copilot Chat を使えることを確かめ、GitHub Pull Requests and Issues 拡張機能を追加してモデルを選びます。"
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-05
 ---
 
-エディターで Copilot を使います。Copilot は VS Code に同梱されているため、チャット用に何かをインストールする必要はありません。GitHub 拡張機能を追加し、空のフォルダーを開きます。
+Copilot をエディターで使いましょう。Copilot は VS Code に含まれているため、チャットのためにインストールするものはありません。GitHub 拡張機能を追加してから、空のフォルダーを開きます。
 
-このレッスンでは、次の内容を学習します。
+このレッスンでは、次のことを行います。
 
-- ワークショップの前提条件を確認する。
-- VS Code で Copilot Chat が応答することを確認する。
-- GitHub Pull Requests and Issues 拡張機能をインストールする。
-- 空のプロジェクトフォルダーを開き、モデルを選ぶ。
+- ワークショップの前提条件を確認します。
+- VS Code で Copilot Chat が応答することを確認します。
+- GitHub Pull Requests and Issues 拡張機能をインストールします。
+- 空のプロジェクトフォルダーを開いてモデルを選びます。
 
 ## 前提条件
 
-次のものが必要です。
+必要なもの:
 
-- GitHub アカウント。[GitHub アカウントを作成する][github-signup]か、既存のアカウントを使用します。
-- 有効な Copilot プラン。[Copilot Free または有料の Copilot プランを有効にします][copilot-plans]。組織からすでに Copilot へのアクセスが提供されている場合は、そのアカウントを使用します。
+- GitHub アカウント。[GitHub アカウントを作成][github-signup]するか、既存のアカウントを使います。
+- 有効な Copilot プラン。[Copilot Free または有料 Copilot プランを有効化][copilot-plans]してください。組織から Copilot を利用できる場合は、そのアカウントを使います。
 - [Visual Studio Code][vscode]。
-- インストール済みの [Git][git]。ターミナルで `git --version` を実行して確認します。
+- [Git][git] がインストールされていること。ターミナルで `git --version` を実行して確認します。
 
 > [!IMPORTANT]
-> Copilot Free には、プルリクエスト向けの Copilot コードレビューは含まれません。[レッスン 8][review-lesson]でレビューを依頼するには、[Copilot コードレビューへのアクセス][code-review]が必要です。アクセスできない場合は、そのレッスンにある手動レビューの手順に従います。
+> Copilot Free には pull request の Copilot コードレビューが含まれていません。[レッスン 8][review-lesson]のレビュー依頼には、[Copilot コードレビューへのアクセス][code-review]が必要です。利用できない場合は、そのレッスンにある手動レビューの代替手順に従ってください。
 
-## VS Code のセットアップ
+## VS Code をセットアップする
 
-1. [VS Code][vscode] をインストールし、GitHub にサインインします。Copilot と Copilot Chat は組み込まれているため、タイトルバーから **Chat** ビューを開き、応答することを確認します。
-2. **Extensions** ビューを開き、公式の [GitHub Pull Requests and Issues][pr-extension] 拡張機能をインストールして、Issue とプルリクエストがサイドバーに表示されるようにします。
-3. `space-quiz` という名前の空のフォルダーを作成し、**File** > **Open Folder** を選択して開きます。
-4. **Chat** ビューのモデルピッカーを使い、次のセクションの優先順位に従ってモデルを選びます。
+1. [VS Code][vscode] をインストールして GitHub にサインインします。Copilot と Copilot Chat は組み込まれているため、タイトルバーから **Chat** ビューを開き、応答することを確認します。
+2. **Extensions** ビューを開き、公式の [GitHub Pull Requests and Issues][pr-extension] 拡張機能をインストールして、サイドバーに issue と pull request が表示されるようにします。
+3. `space-quiz` という空のフォルダーを作成し、**File** > **Open Folder** を選択して開きます。
+4. **Chat** ビューのモデルピッカーで、次のセクションの優先順位に従ってモデルを選びます。
 
 ## モデルを選ぶ
 
 利用可能な最初の選択肢を選びます。
 
-1. **GPT-6-Luna** (推奨)。
-2. バランスのよい代替として **Auto**。
+1. **GPT-6-Luna**（推奨）。
+2. バランスの取れた代替として **Auto**。
 3. [利用可能なモデルの一覧][active-models]にある任意のモデル。
 
-利用できるモデルは、プラン、組織のポリシー、製品のバージョンによって異なります。
+利用可能なモデルは、プラン、組織のポリシー、製品のバージョンによって異なります。
 
 ## まとめと次のステップ
 
-VS Code に Copilot Chat、GitHub 拡張機能、空の `space-quiz` フォルダーが揃いました。[レッスン 1: ワークスペースでの構築][next-lesson]に進みます。
+Copilot Chat、GitHub 拡張機能、空の `space-quiz` フォルダーを備えた VS Code を準備できました。[レッスン 1: ワークスペースで構築する][next-lesson]に進みます。
 
 [github-signup]: https://github.com/signup
 [copilot-plans]: https://github.com/features/copilot/plans

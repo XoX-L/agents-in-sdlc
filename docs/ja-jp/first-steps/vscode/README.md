@@ -1,38 +1,38 @@
 ---
 title: "Visual Studio Code のはじめの一歩"
-description: "Space Quiz を構築、テスト、公開しながら、Visual Studio Code の GitHub Copilot をガイド付きコースで体験します。"
+description: "Space Quiz を作成、テスト、公開しながら、Visual Studio Code で GitHub Copilot を体験します。"
 slug: ja-jp/first-steps/vscode
 authors:
   - jamesmontemagno
 lastUpdated: 2026-09-28
 ---
 
-初心者向けのハンズオンで、Visual Studio Code の GitHub Copilot を体験します。空のフォルダーからカラフルな Space Quiz を構築し、エディター中心の開発の流れを学びます。ワークスペースで構築し、コンテキストを確認して、Git に変更を記録する前にテストします。編集前に計画を立て、VS Code を離れずに GitHub のツールで Issue とプルリクエストを扱います。
+Visual Studio Code で GitHub Copilot を初心者向けのハンズオンで体験しましょう。空のフォルダーからカラフルな Space Quiz を作り、エディター中心のワークフローを学びます。ワークスペースで構築し、コンテキストを確認し、Git に変更を書き込む前にテストし、編集前に計画します。VS Code を離れずに GitHub ツールで issue や pull request を扱います。
 
-ワークショップの所要時間は約 60～90 分です。プロジェクトは実行時の依存関係を持たない単一の HTML ファイルで構成されるため、エディターでの Copilot の学習に集中できます。
+所要時間は約 60～90 分です。プロジェクトは実行時依存関係のない単一の HTML ファイルを使用するため、エディターで Copilot を使う学習に集中できます。
 
 > [!NOTE]
-> このワークショップは [James Montemagno][james] が作成し、[First Steps with GitHub Copilot][source-lab] を基に構成されています。元のコンテンツは [MIT License][source-license] で公開されています。
+> このワークショップは [James Montemagno][james] が作成し、[First Steps with GitHub Copilot][source-lab] をもとに編集しています。元のコンテンツは [MIT License][source-license] のもとで公開されています。
 
 ## レッスン
 
-| レッスン | トピック | 実施内容 |
+| レッスン | トピック | 内容 |
 | ------ | ----- | ---------------- |
-| [0. 前提条件とセットアップ][lesson-0] | セットアップ | 前提条件を確認し、GitHub 拡張機能を追加してフォルダーを開き、モデルを選ぶ |
-| [1. ワークスペースでの構築][lesson-1] | 構築 | クイズを構築し、統合ブラウザーでプレビューして、選んだ要素を仕上げる |
-| [2. プロジェクトの指示の記録][lesson-2] | 指示 | `/init` で `.github/copilot-instructions.md` を生成して調整する |
-| [3. コンテキストの確認とテスト][lesson-3] | テスト | チャットのコンテキストを確認し、Git に変更を記録する前にスモークテストを実行する |
-| [4. プロジェクトの公開][lesson-4] | 公開 | Source Control で初期化、コミット、公開する |
-| [5. 編集前の計画][lesson-5] | 計画 | Plan モードを使って次の機能のアプローチに合意する |
-| [6. Copilot に GitHub を扱うツールを提供する][lesson-6] | ツール | GitHub MCP サーバーを有効にしてレビューする |
-| [7. Issue の計画と実装][lesson-7] | 実装 | GitHub のツールで Issue を作成し、新しいセッションで 1 つ実装する |
-| [8. レビューとマージ][lesson-8] | レビュー | Source Control からプルリクエストを作成し、レビューを依頼してマージする |
-| [9. クラウドセッションに引き継ぐ][lesson-9] | 委任 | ハーネスを Cloud に切り替え、新機能の作成を委任する |
-| [10. 振り返りと次のステップ][lesson-10] | 振り返り | ワークフローを振り返り、学習を続ける |
+| [0. 前提条件とセットアップ][lesson-0] | セットアップ | 前提条件を確認し、GitHub 拡張機能を追加してフォルダーを開き、モデルを選びます |
+| [1. ワークスペースで構築する][lesson-1] | 構築 | クイズを作成して統合ブラウザーでプレビューし、選んだ要素を仕上げます |
+| [2. プロジェクト指示を記録する][lesson-2] | 指示 | `/init` を使って `.github/copilot-instructions.md` を生成し、調整します |
+| [3. コンテキストを確認してテストする][lesson-3] | テスト | Git に変更を書き込む前に、チャットのコンテキストを確認してスモークテストを実行します |
+| [4. プロジェクトを公開する][lesson-4] | 公開 | Source Control から初期化、コミット、公開を行います |
+| [5. 編集前に計画する][lesson-5] | 計画 | Plan モードで次の機能に取り組む方針を決めます |
+| [6. Copilot に GitHub 対応ツールを提供する][lesson-6] | ツール | GitHub MCP サーバーを有効にして確認します |
+| [7. issue を計画して実装する][lesson-7] | 実装 | GitHub ツールで issue を作成し、新しいセッションで 1 つ実装します |
+| [8. レビューしてマージする][lesson-8] | レビュー | Source Control から pull request を作成し、レビューを依頼してマージします |
+| [9. クラウドセッションに引き継ぐ][lesson-9] | 委任 | ハーネスを Cloud に切り替えて新機能を委任します |
+| [10. 振り返りと次のステップ][lesson-10] | 振り返り | ワークフローを振り返り、学習を続けます |
 
-## はじめる
+## はじめに
 
-[レッスン 0: 前提条件とセットアップから始めます][lesson-0]。
+[レッスン 0: 前提条件とセットアップを開始する][lesson-0]。
 
 [james]: https://github.com/jamesmontemagno
 [source-lab]: https://github.com/jamesmontemagno/first-steps-with-github-copilot

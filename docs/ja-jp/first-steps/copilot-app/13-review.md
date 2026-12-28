@@ -1,44 +1,44 @@
 ---
 title: "レッスン 13 - 振り返りと次のステップ"
-description: "GitHub Pages での公開を含む GitHub Copilot app のワークフローを振り返り、学習を続けるためのリソースを確認します。"
+description: "GitHub Pages へのデプロイを含む GitHub Copilot app のワークフローを振り返り、学習を続けるためのリソースを確認します。"
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-12
 ---
 
-空のフォルダーから、作業の計画、分離された環境での実装、コードレビュー、自動化、セッションへのリモートアクセス、視覚的な Canvas、GitHub Pages で公開したサイトまで、ひととおりの開発ワークフローでエージェントを指揮しました。
+空のフォルダーから始めて、作業の計画、隔離された実装、コードレビュー、自動化、リモートからのセッション確認、視覚的な Canvas、公開済み GitHub Pages サイトまで、エージェントを使った開発ワークフローをひと通り進めました。
 
-## 完了した内容
+## 完了したこと
 
-次の作業を完了しました。
+次のことを行いました。
 
 - Interactive モードでローカルプロジェクトを作成しました。
-- ブラウザーからのリアルタイムのフィードバックを使って、クイズを構築し、改善しました。
+- ライブブラウザーで確認しながらクイズを作成、改善しました。
 - セッションの詳細を確認し、ブラウザーレベルのスモークテストを実行しました。
 - `/init` でプロジェクトのルールを記録しました。
 - プロジェクトを GitHub リポジトリとして公開しました。
-- 範囲を絞ったバックログを作成しました。
-- 分離された worktree で Issue を実装し、差分をレビューしました。
-- コードを変更する前に、2 つ目の Issue の計画を立てました。
-- プルリクエストのレビューと Agent Merge を通じて、Issue の実装を公開しました。
-- 毎週の Issue のトリアージを自動化しました。
-- ローカルセッションの進行をリモートから確認しました。
-- 共有の Kanban Canvas を試しました。
-- Space Quiz を GitHub Pages にデプロイし、サイトが公開されたことを確認しました。
+- テーマを絞ったバックログを作成しました。
+- 隔離された worktree で issue を実装し、差分をレビューしました。
+- コードを変更する前に 2 つ目の issue を計画しました。
+- pull request のレビューと Agent Merge を通じて issue を完了しました。
+- issue トリアージを毎週自動化しました。
+- ローカルセッションをリモートから確認しました。
+- 共有 Kanban Canvas を試しました。
+- Space Quiz を GitHub Pages にデプロイし、公開サイトを確認しました。
 
 ## さらに学ぶ
 
-- [GitHub Copilot app について学びます][about-app]。
-- [公式の入門ガイドを確認します][getting-started]。
-- [エージェントセッションの使い方を学びます][agent-sessions]。
-- [アプリで Issue とプルリクエストを管理します][issues-and-prs]。
-- [Copilot のコードレビューについて学びます][code-review]。
-- [Canvas 拡張機能を構築して使用します][canvas-extensions]。
-- [GitHub Pages でサイトを公開します][github-pages]。
-- [実際のコードで役立つプロンプトを書くためのベストプラクティスを確認します][best-practices]。
-- [Copilot のプランを比較します][copilot-plans]。
+- [GitHub Copilot app について学ぶ][about-app]
+- [公式のスタートガイドを確認する][getting-started]
+- [エージェントセッションの使い方を学ぶ][agent-sessions]
+- [アプリで issue と pull request を管理する][issues-and-prs]
+- [Copilot コードレビューについて学ぶ][code-review]
+- [Canvas 拡張機能を構築して使う][canvas-extensions]
+- [GitHub Pages でサイトを公開する][github-pages]
+- [実際のコードに適したプロンプトのベストプラクティスを学ぶ][best-practices]
+- [Copilot のプランを比較する][copilot-plans]
 
-[Copilot CLI のはじめの一歩ワークショップ][first-steps-cli]または [Visual Studio Code のはじめの一歩ワークショップ][first-steps-vscode]で、別の作業方法を使って同じ Space Quiz を構築してみてください。完成したアプリケーションとチームのバックログを使う、より深いシナリオに取り組む準備ができたら、[実践的な GitHub Copilot app ワークショップ][real-world-app]に進みます。
+同じ Space Quiz を別の方法で進めるには、[Copilot CLI のはじめの一歩ワークショップ][first-steps-cli]または [Visual Studio Code のはじめの一歩ワークショップ][first-steps-vscode]に取り組みましょう。完全なアプリケーションとチームのバックログを使った、さらに詳しいシナリオに取り組む場合は、[GitHub Copilot app の実践的な開発ワークショップ][real-world-app]に進んでください。
 
 [about-app]: https://docs.github.com/copilot/concepts/agents/github-copilot-app
 [getting-started]: https://docs.github.com/copilot/how-tos/github-copilot-app/getting-started

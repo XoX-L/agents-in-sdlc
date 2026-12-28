@@ -6,34 +6,34 @@ authors:
 lastUpdated: 2026-09-28
 ---
 
-ターミナル中心の開発の流れを完了しました。ターミナルを離れずに、クイズの構築、差分のレビュー、公開、セッションの並行実行、編集前の計画、セッションの再開、プルリクエストのマージ、新しい作業の委任を行いました。
+ターミナル中心のワークフローを完了しました。クイズを作成して差分を確認し、公開し、セッションを並行して実行し、編集前に計画し、セッションを再開し、pull request をマージして、新しい作業を委任しました。
 
-## 完了した内容
+## 完了したこと
 
-次の作業を完了しました。
+次のことを行いました。
 
 - Copilot CLI をインストールし、`/model` でモデルを選びました。
-- 1 つのプロンプトからクイズを構築し、改善しました。
+- プロンプト 1 つでクイズを作成して改善しました。
 - `/init` でプロジェクトのルールを記録しました。
-- プロンプトまたは手動の操作でプロジェクトを公開しました。
-- サイドパネルから Issue をチャットに追加し、`/diff` で変更をレビューしました。
-- `/worktree` を使い、専用の worktree で 2 つ目のセッションを実行しました。
-- コードを変更する前に、`/plan` で 2 つ目の Issue の計画を立てました。
+- プロンプトまたは手動でプロジェクトを公開しました。
+- サイドパネルからチャットに issue を追加し、`/diff` で変更をレビューしました。
+- `/worktree` を使って独自の worktree で 2 つ目のセッションを実行しました。
+- コードを変更する前に `/plan` で 2 つ目の issue を計画しました。
 - `/context` と `/clear` でコンテキストを確認して管理しました。
 - `copilot --resume` と `/resume` でセッションを再開しました。
-- `/pr create` と `/pr agentmerge` でプルリクエストを作成してマージしました。
-- `/delegate` で新機能の作成を委任しました。
+- `/pr create` と `/pr agentmerge` で pull request を作成してマージしました。
+- `/delegate` で新機能を委任しました。
 
 ## さらに学ぶ
 
-- [macOS、Windows、Linux に Copilot CLI をインストールします][install-cli]。
-- [Copilot CLI とそのスラッシュコマンドやフラグについて学びます][about-cli]。
-- [GitHub CLI を使ってリポジトリやプルリクエストを操作します][gh-cli]。
-- [Git をインストールします][git]。
-- [実際のコードで役立つプロンプトを書くためのベストプラクティスを確認します][best-practices]。
-- [Copilot のプランを比較します][copilot-plans]。
+- [macOS、Windows、Linux に Copilot CLI をインストールする][install-cli]
+- [Copilot CLI とスラッシュコマンド、フラグについて学ぶ][about-cli]
+- [リポジトリと pull request に GitHub CLI を使う][gh-cli]
+- [Git をインストールする][git]
+- [実際のコードに適したプロンプトのベストプラクティスを学ぶ][best-practices]
+- [Copilot のプランを比較する][copilot-plans]
 
-[GitHub Copilot app のはじめの一歩ワークショップ][first-steps-app]または [Visual Studio Code のはじめの一歩ワークショップ][first-steps-vscode]で、別の作業方法を使って同じ Space Quiz を構築してみてください。完成したアプリケーションとチームのバックログを使う、より深いシナリオに取り組む準備ができたら、[実践的な Copilot CLI ワークショップ][real-world-cli]に進みます。
+同じ Space Quiz を別の方法で進めるには、[GitHub Copilot app のはじめの一歩ワークショップ][first-steps-app]または [Visual Studio Code のはじめの一歩ワークショップ][first-steps-vscode]に取り組みましょう。完全なアプリケーションとチームのバックログを使った、さらに詳しいシナリオに取り組む場合は、[実践的な GitHub Copilot CLI ワークショップ][real-world-cli]に進んでください。
 
 [install-cli]: https://docs.github.com/copilot/how-tos/set-up/install-copilot-cli
 [about-cli]: https://docs.github.com/copilot/concepts/agents/about-copilot-cli

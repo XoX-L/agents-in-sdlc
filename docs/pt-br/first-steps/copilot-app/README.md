@@ -1,39 +1,39 @@
 ---
-title: "Tour do aplicativo GitHub Copilot"
-description: "Faça um tour guiado pelo aplicativo GitHub Copilot criando e entregando um Space Quiz."
+title: "Tour pelo aplicativo GitHub Copilot"
+description: "Faça um tour guiado pelo aplicativo GitHub Copilot criando e publicando um Space Quiz."
 slug: pt-br/first-steps/copilot-app
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-12
 ---
 
-Faça um tour prático pelo aplicativo GitHub Copilot, pensado para quem está começando. Você criará um Space Quiz colorido a partir de uma pasta vazia e percorrerá todo o ciclo de desenvolvimento, do primeiro prompt a um pull request revisado e a um site publicado no GitHub Pages.
+Faça um tour prático e acessível para iniciantes pelo aplicativo GitHub Copilot. Você criará um Space Quiz colorido a partir de uma pasta vazia e percorrerá todo o ciclo de desenvolvimento, desde o primeiro prompt até um pull request revisado e um site publicado no GitHub Pages.
 
-O workshop leva aproximadamente de 60 a 90 minutos. O projeto usa um único arquivo HTML, sem dependências de tempo de execução, para que você possa se concentrar em conhecer o aplicativo e seus fluxos de trabalho com agentes.
+O workshop leva aproximadamente 60 a 90 minutos. Seu projeto usa um único arquivo HTML, sem dependências de runtime, para que você possa se concentrar em aprender a usar o aplicativo e seus fluxos de trabalho agênticos.
 
 > [!NOTE]
-> Este workshop foi criado por [James Montemagno][james] e adaptado de [First Steps with GitHub Copilot][source-lab]. O conteúdo original está disponível sob a [licença MIT][source-license].
+> Este workshop foi criado por [James Montemagno][james] e adaptado de [First Steps with GitHub Copilot][source-lab]. O conteúdo original está disponível sob a [Licença MIT][source-license].
 
 ## Lições
 
 | Lição | Tópico | O que você fará |
 | ------ | ----- | ---------------- |
-| [0. Pré-requisitos e configuração][lesson-0] | Configuração | Verificar os pré-requisitos, instalar o aplicativo, escolher um modelo e explorar o espaço de trabalho |
-| [1. Criar o espaço de trabalho][lesson-1] | Criação | Iniciar uma sessão Interactive em uma pasta local vazia |
-| [2. Criar e aprimorar][lesson-2] | Criação | Criar o quiz e aprimorá-lo no navegador integrado |
-| [3. Inspecionar e testar][lesson-3] | Contexto e teste | Revisar os detalhes do projeto e do uso e executar um teste básico de funcionamento no navegador |
-| [4. Registrar instruções do projeto][lesson-4] | Instruções | Gerar e adaptar instruções para o agente com `/init` |
-| [5. Publicar o projeto][lesson-5] | Publicação | Criar um repositório público no GitHub a partir do projeto local |
-| [6. Trabalhar com issues e sessões][lesson-6] | Implementação | Criar um backlog, implementar uma issue em uma worktree isolada e revisar o diff |
-| [7. Planejar antes de editar][lesson-7] | Planejamento | Usar o modo Plan para definir uma abordagem para uma segunda issue |
-| [8. Concluir o ciclo de revisão][lesson-8] | Revisão | Abrir um pull request, tratar o feedback da revisão do Copilot e usar o Agent Merge |
-| [9. Automatizar a triagem de issues][lesson-9] | Automação | Agendar e executar uma automação semanal de triagem de issues |
-| [10. Continuar uma sessão remotamente][lesson-10] | Acesso remoto (opcional) | Acompanhar uma sessão local em andamento pela web ou pelo celular com `/remote` |
-| [11. Explorar um Canvas][lesson-11] | Canvas | Iniciar o trabalho a partir de um Canvas Repository Issues Kanban |
-| [12. Publicar o site com GitHub Pages][lesson-12] | Publicação | Revisar e mesclar um workflow de Pages e verificar o site publicado |
-| [13. Revisão e próximos passos][lesson-13] | Revisão | Recapitular o fluxo de trabalho e continuar aprendendo |
+| [0. Pré-requisitos e configuração][lesson-0] | Configuração | Verifique os pré-requisitos, instale o aplicativo, escolha um modelo e explore o workspace |
+| [1. Crie o workspace][lesson-1] | Criar | Inicie uma sessão interativa em uma pasta local vazia |
+| [2. Crie e aprimore][lesson-2] | Desenvolver | Crie o quiz e refine-o no navegador integrado |
+| [3. Inspecione e teste][lesson-3] | Contexto e teste | Revise os detalhes do projeto e de uso e execute um teste rápido no navegador |
+| [4. Registre as instruções do projeto][lesson-4] | Instruções | Gere e personalize instruções para agentes com `/init` |
+| [5. Publique o projeto][lesson-5] | Publicar | Crie um repositório público no GitHub a partir do projeto local |
+| [6. Trabalhe com issues e sessões][lesson-6] | Implementar | Crie um backlog, implemente uma issue em um worktree isolado e revise o diff |
+| [7. Planeje antes de editar][lesson-7] | Planejar | Use o modo Plan para combinar uma abordagem para uma segunda issue |
+| [8. Conclua o ciclo de revisão][lesson-8] | Revisar | Abra um pull request, resolva comentários de revisão do Copilot e use o Agent Merge |
+| [9. Automatize a triagem de issues][lesson-9] | Automatizar | Agende e execute uma automação semanal de triagem de issues |
+| [10. Continue uma sessão remotamente][lesson-10] | Remoto (opcional) | Acompanhe uma sessão local em andamento pela Web ou pelo celular usando `/remote` |
+| [11. Explore um Canvas][lesson-11] | Canvas | Comece a trabalhar usando um Canvas Kanban de issues do repositório |
+| [12. Implante com o GitHub Pages][lesson-12] | Implantar | Revise e mescle um fluxo de trabalho do Pages e verifique o site no ar |
+| [13. Revisão e próximas etapas][lesson-13] | Revisar | Recapitule o fluxo de trabalho e continue aprendendo |
 
-## Começar
+## Comece
 
 [Comece pela Lição 0: Pré-requisitos e configuração][lesson-0].
 
